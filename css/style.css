@@ -1,0 +1,274 @@
+/* ===== General Styles ===== */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  background-color: #fff;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+  background-color: #222;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.7em;
+  font-weight: 600;
+}
+.logo span {
+  color: #e67e22;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+nav a.active,
+nav a:hover {
+  color: #e67e22;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: url('../images/hero.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #e67e22;
+  color: white;
+  padding: 10px 25px;
+  margin-top: 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #cf6a00;
+}
+
+/* ===== Grid Layouts ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin: 40px;
+  text-align: center;
+}
+.grid img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* ===== Sections ===== */
+.featured, .testimonials, .newsletter, .products, .about, .blog, .contact {
+  padding: 60px 40px;
+  text-align: center;
+}
+.featured h2,
+.testimonials h2,
+.newsletter h2 {
+  font-family: 'Oswald', sans-serif;
+  color: #222;
+}
+
+/* ===== Testimonials ===== */
+blockquote {
+  font-style: italic;
+  color: #555;
+  max-width: 600px;
+  margin: 20px auto;
+}
+blockquote cite {
+  display: block;
+  color: #e67e22;
+  margin-top: 5px;
+}
+
+/* ===== Newsletter / Contact Forms ===== */
+form {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+input, textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #cf6a00;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
+footer a {
+  color: #e67e22;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .hero h1 {
+    font-size: 1.8em;
+  }
+}
+.values-list {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.values-list p {
+  margin: 8px 0;
+}
+
+.about p {
+  max-width: 1000px;
+  margin: 15px auto;
+  line-height: 1.6;
+}
+
+.blog article {
+  margin-bottom: 30px;
+}
+
+.products article,
+.featured article {
+  padding: 10px;
+}
+.about {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about p {
+  max-width: 900px;
+  margin: 15px auto;
+  line-height: 1.6;
+}
+.about {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 30px;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.about p {
+  max-width: 850px;
+  margin: 18px auto;
+  line-height: 1.6;
+  white-space: normal;
+}
+
+.about h1,
+.about h2 {
+  text-align: center;
+}
+
+body {
+  overflow-x: hidden;
+}
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 70px 30px;
+  text-align: center;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 18px auto;
+  line-height: 1.6;
+}
+
+.values-list {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.values-list p {
+  margin: 10px 0;
+}
+header {
+  background-color: #222;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  height: auto;
+}
+
+header nav ul {
+  display: flex;
+  gap: 25px;
+}
+
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 30px;
+  text-align: center;
+}
+.about {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
